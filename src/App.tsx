@@ -102,14 +102,14 @@ function HeadTags() {
         name="description"
         content="MediReminder is a simple and reliable pill reminder app to help you and your family take medicines on time. Perfect for parents and elders."
       />
-      <link rel="canonical" href="https://shubh435.github.io/medireminder" />
+      <link rel="canonical" href="https://medireminder-pills-reminder.vercel.app" />
       <meta property="og:title" content="MediReminder – Best Pill Reminder App for Daily Medicines" />
       <meta
         property="og:description"
         content="MediReminder is a simple and reliable pill reminder app to help you and your family take medicines on time. Perfect for parents and elders."
       />
       <meta property="og:type" content="website" />
-      <meta property="og:url" content="https://shubh435.github.io/medireminder" />
+      <meta property="og:url" content="https://medireminder-pills-reminder.vercel.app" />
       <meta name="twitter:card" content="summary_large_image" />
       <meta name="twitter:title" content="MediReminder – Best Pill Reminder App for Daily Medicines" />
       <meta
