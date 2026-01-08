@@ -12,7 +12,7 @@ import Privacy from "./pages/Privacy";
 const structuredData = {
   "@context": "https://schema.org",
   "@type": "MobileApplication",
-  name: "MediReminder",
+  name: "MediReminder - Pills Reminder",
   applicationCategory: "HealthApplication",
   operatingSystem: "Android, iOS",
   offers: {
@@ -97,24 +97,24 @@ function HeadTags() {
   const ldJson = useMemo(() => JSON.stringify(structuredData), []);
   return (
     <>
-      <title>MediReminder – Best Pill Reminder App for Daily Medicines</title>
+      <title>MediReminder - Pills Reminder | Never Miss Your Medication</title>
       <meta
         name="description"
-        content="MediReminder is a simple and reliable pill reminder app to help you and your family take medicines on time. Perfect for parents and elders."
+        content="MediReminder - Pills Reminder is a simple and reliable medication reminder app to help you and your family take medicines on time. Perfect for parents and elders. Never miss a dose again with loud, timely alerts."
       />
       <link rel="canonical" href="https://medireminder-pills-reminder.vercel.app" />
-      <meta property="og:title" content="MediReminder – Best Pill Reminder App for Daily Medicines" />
+      <meta property="og:title" content="MediReminder - Pills Reminder | Never Miss Your Medication" />
       <meta
         property="og:description"
-        content="MediReminder is a simple and reliable pill reminder app to help you and your family take medicines on time. Perfect for parents and elders."
+        content="MediReminder - Pills Reminder is a simple and reliable medication reminder app to help you and your family take medicines on time. Perfect for parents and elders. Never miss a dose again with loud, timely alerts."
       />
       <meta property="og:type" content="website" />
       <meta property="og:url" content="https://medireminder-pills-reminder.vercel.app" />
       <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:title" content="MediReminder – Best Pill Reminder App for Daily Medicines" />
+      <meta name="twitter:title" content="MediReminder - Pills Reminder | Never Miss Your Medication" />
       <meta
         name="twitter:description"
-        content="MediReminder is a simple and reliable pill reminder app to help you and your family take medicines on time. Perfect for parents and elders."
+        content="MediReminder - Pills Reminder is a simple and reliable medication reminder app to help you and your family take medicines on time. Perfect for parents and elders. Never miss a dose again with loud, timely alerts."
       />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson }} />
     </>
@@ -143,10 +143,10 @@ function Home() {
             <div className="max-w-2xl space-y-6">
               <div className="flex items-center gap-3">
                 <AppIcon />
-                <span className="text-lg font-semibold">MediReminder</span>
+                <span className="text-lg font-semibold">MediReminder - Pills Reminder</span>
               </div>
               <h1 className="text-3xl md:text-5xl font-bold leading-tight">
-                MediReminder – The Smart Pill Reminder App for You &amp; Your Family
+                Never Miss Your Medication – The Smart Pill Reminder App for You &amp; Your Family
               </h1>
               <p className="text-lg md:text-xl text-white/90">
                 Never miss a dose again. Loud, simple medicine reminders for parents, elders, and busy people.
@@ -240,7 +240,7 @@ function Home() {
 
       <footer className="bg-[#1E1E2F] text-[#F8FAFC]">
         <Container className="py-8 flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="text-sm text-white/80">© {new Date().getFullYear()} MediReminder. All rights reserved.</div>
+          <div className="text-sm text-white/80">© {new Date().getFullYear()} MediReminder - Pills Reminder. All rights reserved.</div>
           <div className="flex items-center gap-4 text-sm text-white/80">
             <Link to="/privacy" className="hover:text-white">
               Privacy
